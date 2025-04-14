@@ -1,4 +1,4 @@
-# Setting a Github repository OCI_DOCUMENTATION.
+# Setting a Github repository OCI_DOC.
 
 # Download and install VS Code (Visual Studio).
 -- visit https://code.visualstudio.com/download to the get software 
