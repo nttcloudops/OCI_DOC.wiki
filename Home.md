@@ -1,4 +1,5 @@
 # Setting a Github repository OCI_DOC.
+![image](https://github.com/user-attachments/assets/5fcecb96-0317-4757-a380-fe85653ebb21)
 
 # Download and install VS Code (Visual Studio).
 -- visit https://code.visualstudio.com/download to the get software 
