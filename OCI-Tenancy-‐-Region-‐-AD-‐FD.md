@@ -37,3 +37,7 @@ High availability: Deploy resources across ADs to survive data center failures.
 Distribute resources across FDs to avoid single points of failure.
 
 > Example: Placing two VM instances in FD1 and FD2 ensures one survives a hardware crash.
+
+
+
+![image](https://github.com/user-attachments/assets/6eb8c7a6-2f6f-4d23-b551-eca56080ab62)
