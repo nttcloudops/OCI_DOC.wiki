@@ -10,3 +10,4 @@
 Open https://cloud.oracle.com/
 Signup a new cloud account
 Create cloud account name 
+![image](https://github.com/user-attachments/assets/38603a36-68bd-44b7-8495-c09feb8c3b6e)
