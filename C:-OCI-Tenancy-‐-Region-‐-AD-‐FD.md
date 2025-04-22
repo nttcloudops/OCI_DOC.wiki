@@ -3,7 +3,7 @@
 * It is the organization’s "home" in Oracle Cloud.
 * Created automatically when you sign up for Oracle Cloud Infrastructure (OCI).
 
-### Key Features:
+Key Features:
 1. Root compartment for organizing resources.
 1. Tied to a single subscription (usually one per organization).
 1. Use compartments to group resources (e.g., by team, project).
@@ -12,7 +12,7 @@
 * A region is a geographic area where Oracle hosts its cloud infrastructure (e.g., Mumbai, London, Tokyo).
 * Regions are independent of each other and separated by large distances.
 
-### Purpose:
+Purpose:
 1. Data residency (compliance with local laws).
 1. Disaster recovery (host resources in multiple regions).
 
@@ -23,7 +23,7 @@
 * Each region has 3 ADs for redundancy.
 * ADs are isolated but connected via low-latency networks.
 
-### Purpose:
+Purpose:
 High availability: Deploy resources across ADs to survive data center failures.
 
 > Example: Hosting a database in AD1 and a backup in AD2 within the same region.
@@ -33,7 +33,7 @@ High availability: Deploy resources across ADs to survive data center failures.
 * Each AD has 3 FDs.
 * FDs protect against hardware failures (e.g., power supply, rack issues).
 
-### Purpose:
+Purpose:
 Distribute resources across FDs to avoid single points of failure.
 
 > Example: Placing two VM instances in FD1 and FD2 ensures one survives a hardware crash.
