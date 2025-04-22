@@ -8,7 +8,7 @@ Key Features:
 1. Tied to a single subscription (usually one per organization).
 1. Use compartments to group resources (e.g., by team, project).
 ------------------------------------------------------------------------------------------------------------------------------------------------------
-## 2.Region
+## 2. Region
 * A region is a geographic area where Oracle hosts its cloud infrastructure (e.g., Mumbai, London, Tokyo).
 * Regions are independent of each other and separated by large distances.
 
@@ -18,7 +18,7 @@ Purpose:
 
 > Example: If you deploy resources in the Mumbai region, they are physically stored in Oracle’s data centers in India.
 ------------------------------------------------------------------------------------------------------------------------------------------------------
-##  3.Availability Domain (AD)
+##  3. Availability Domain (AD)
 * An availability domain (AD) is one or more data centers within a region. 
 * Each region has 3 ADs for redundancy.
 * ADs are isolated but connected via low-latency networks.
@@ -28,7 +28,7 @@ High availability: Deploy resources across ADs to survive data center failures.
 
 > Example: Hosting a database in AD1 and a backup in AD2 within the same region.
 ------------------------------------------------------------------------------------------------------------------------------------------------------
-## 4.Fault Domain (FD)
+## 4. Fault Domain (FD)
 * A fault domain (FD) is a logical group of hardware (servers, storage) within an AD. 
 * Each AD has 3 FDs.
 * FDs protect against hardware failures (e.g., power supply, rack issues).
