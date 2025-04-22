@@ -1,12 +1,12 @@
-# Setting a Github repository OCI_DOC.
+#1 Setting a Github repository OCI_DOC.
 ![image](https://github.com/user-attachments/assets/5fcecb96-0317-4757-a380-fe85653ebb21)
 
-# Download and install VS Code (Visual Studio).
+#2 Download and install VS Code (Visual Studio).
 -- visit https://code.visualstudio.com/download to the get software 
 # Enabling GitHub Copilot using VS.
 <img width="950" alt="image" src="https://github.com/user-attachments/assets/32102c1e-ac26-46b7-96dd-3c424fa8fa03" />
 
-# Subscribe to the OCI tenancy.
+#3 Subscribe to the OCI tenancy.
 Open https://cloud.oracle.com/
 Signup a new cloud account
 Create cloud account name 
