@@ -14,10 +14,12 @@
 
 **1. Log in to Oracle Cloud Console**
 - Access your Oracle Cloud account.
+![image](https://github.com/user-attachments/assets/297428a6-ec17-47ee-8eb8-5a9121864ef9)
 
 
 **2. Open the Navigation Menu**
 - Click the *hamburger menu* (three horizontal lines) in the top-left corner.
+![image](https://github.com/user-attachments/assets/fa4ba669-6fe5-4e6c-9c6c-3faaa3191ffc)
 
 **3. Go to Identity & Security**
 - Under the navigation menu, select **Identity & Security**.
