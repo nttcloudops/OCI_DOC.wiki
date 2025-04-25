@@ -48,4 +48,4 @@
 1. You can create three top-level compartments named `HR`, `IT`, and `Finance` under the root compartment. 
 1. Inside `HR`, you might create sub-compartments like `HR-Dev`, `HR-Test`, and `HR-Prod` for different environments.
 
-Note: Compartments are essential for organizing and securing your OCI and OIC resources. Creating them is straightforward via the OCI Console, and they provide a foundation for access control and resource management across your cloud environment
+**Note:** Compartments are essential for organizing and securing your OCI and OIC resources. Creating them is straightforward via the OCI Console, and they provide a foundation for access control and resource management across your cloud environment
