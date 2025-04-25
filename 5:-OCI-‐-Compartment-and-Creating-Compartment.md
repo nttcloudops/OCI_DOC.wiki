@@ -19,18 +19,22 @@
 
 **2. Open the Navigation Menu**
 - Click the *hamburger menu* (three horizontal lines) in the top-left corner.
+- Then, click on **Compartments**.
 ![image](https://github.com/user-attachments/assets/fa4ba669-6fe5-4e6c-9c6c-3faaa3191ffc)
 
 **3. Go to Identity & Security**
 - Under the navigation menu, select **Identity & Security**.
-- Then, click on **Compartments**.
+![image](https://github.com/user-attachments/assets/bdd75b3d-19fb-4bb0-827e-073bfbbe4c2c)
 
 **4. View Existing Compartments**
 - You’ll see a list of compartments that exist in your tenancy.
 - The root compartment (named after your tenancy) is created by default.
+![image](https://github.com/user-attachments/assets/0912029f-7de7-4b91-a80e-7951e5b8fa73)
 
 **5. Click ‘Create Compartment’**
 - Click the **Create Compartment** button.
+![image](https://github.com/user-attachments/assets/a371bb01-c16d-4925-bdef-a3c4f26ee54f)
+![image](https://github.com/user-attachments/assets/d472fed5-5443-4e5c-97ee-5605ca716fc3)
 
 
 **6. Fill in Compartment Details**
@@ -38,9 +42,11 @@
 - **Description:** Provide a brief description of the compartment’s purpose.
 - **Parent Compartment:** By default, this is the root compartment, but you can select another compartment if you want to create a sub-compartment.
 - **Tags (Optional):** Add tags if you want to organize and manage resources by business needs.
+![image](https://github.com/user-attachments/assets/7cc255ea-1cb3-4c69-a54c-d09723c8c330)
 
 **7. Create the Compartment**
 - Click **Create Compartment** to finish.
+![image](https://github.com/user-attachments/assets/f2122285-2fd7-4980-a700-7ab8bf4b25d0)
 
 **8. (Optional) Set Policies**
 - After creating the compartment, you may need to create policies to allow users and groups to access resources in this compartment.
