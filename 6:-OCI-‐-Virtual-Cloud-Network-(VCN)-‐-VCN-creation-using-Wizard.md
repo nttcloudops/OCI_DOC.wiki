@@ -22,6 +22,17 @@ A Virtual Cloud Network (VCN) in Oracle Cloud Infrastructure (OCI) is a customiz
 - Click **Create** to provision the VCN and associated resources.
 
 ---
+## Key Components Created by the Wizard
+| Component            | Purpose                                                                | Example CIDR/Name                     |
+|----------------------|------------------------------------------------------------------------|---------------------------------------|
+| **Internet Gateway** | Enables public internet access for resources in the public subnet.     | Auto-generated (e.g., `IG-OCI_SCM`).  |
+| **NAT Gateway**      | Allows private subnet resources to initiate outbound internet traffic. | Auto-generated (e.g., `NAT-OCI_SCM`). |
+| **Service Gateway**  | Provides access to OCI services (e.g., Object Storage) privately.      | Auto-generated (e.g., `SG-OCI_SCM`).  |
+| **Public Subnet**    | Hosts resources requiring public access (e.g., web servers).           | `10.0.2.0/24`.                        |
+| **Private Subnet**   | Hosts internal resources (e.g., databases).                            | `10.0.1.0/24`.                        |
+
+---
+
 ## Example Configuration
 Here’s a sample setup for a VCN named `OCI_SCM_VCN`:
 ```plaintext
