@@ -1,0 +1,44 @@
+# Virtual Cloud Network (VCN) 
+A Virtual Cloud Network (VCN) in Oracle Cloud Infrastructure (OCI) is a customizable private network that provides isolated environments for cloud resources, complete with subnets, gateways, and security controls.
+
+## Step-by-Step VCN Creation Using the Wizard (**VCN with Internet Connectivity**)
+### 1. **Access the Networking Console**
+- Log in to the OCI Console and navigate to **Networking > Virtual Cloud Networks**.
+- Click **Start VCN Wizard** and select **VCN with Internet Connectivity**.
+
+### 2. **Configure Basic VCN Settings**
+- **Name**: Enter a descriptive name (e.g., `OCI_SCM_VCN`).
+- **Compartment**: Select the target compartment (e.g., `pavancyberdude`).
+- **CIDR Block**: Specify the IPv4 range for the VCN (default: `10.0.0.0/16`). Example: `10.0.0.0/16`.
+- **Public Subnet CIDR**: Define a public subnet range (default: `10.0.0.0/24`). Example: `10.0.2.0/24`.
+- **Private Subnet CIDR**: Define a private subnet range (default: `10.0.1.0/24`). Example: `10.0.1.0/24`.
+
+### 3. **Enable Optional Features**
+- Check **Use DNS Hostnames** to assign DNS labels (e.g., `pcvcn.oraclevcn.com`).
+- Keep default security list rules for SSH access.
+
+### 4. **Review and Create**
+- Validate the configuration details (e.g., gateways, subnets, route tables).
+- Click **Create** to provision the VCN and associated resources.
+
+---
+## Example Configuration
+Here’s a sample setup for a VCN named `OCI_SCM_VCN`:
+```plaintext
+VCN Name: OCI_SCM_VCN  
+Compartment: pavancyberdude  
+VCN CIDR: 10.0.0.0/16  
+Public Subnet: 10.0.2.0/24  
+Private Subnet: 10.0.1.0/24  
+DNS Hostname: Enabled (pcvcn.oraclevcn.com)
+```
+This configuration creates
+- A public subnet with a route to the internet gateway.
+- A private subnet with routes to the NAT and service gateways.
+
+---
+
+## Benefits of Using the Wizard
+- **Simplified Setup**: Preconfigured gateways, subnets, and security lists reduce manual work.
+- **Beginner-Friendly**: Guided workflow minimizes configuration errors.
+- **Time Efficiency**: Full network setup completes in minutes.
