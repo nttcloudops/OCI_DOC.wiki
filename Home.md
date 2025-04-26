@@ -4,4 +4,10 @@
 
 * I am building this manual step by step, adding new pages as I progress through my scheduled learning path.
 
-![image](https://github.com/user-attachments/assets/e247009e-c429-43c5-8ef3-340cd8b81aab)
+## Tools and Techniques (installer or online)
+----
+1. vscode - https://code.visualstudio.com/
+1. mtoolbox 
+1. putty terminal  - https://www.putty.org/
+1. puttygen - https://www.puttygen.com/
+----
