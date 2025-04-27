@@ -1,10 +1,13 @@
 # Virtual Cloud Network (VCN) 
 A Virtual Cloud Network (VCN) in Oracle Cloud Infrastructure (OCI) is a customizable private network that provides isolated environments for cloud resources, complete with subnets, gateways, and security controls.
 
-## Step-by-Step VCN Creation Using the Wizard (**VCN with Internet Connectivity**)
+## Step-by-Step VCN Creation 
 ### 1. **Access the Networking Console**
 - Log in to the OCI Console and navigate to **Networking > Virtual Cloud Networks**.
-- Click **Start VCN Wizard** and select **VCN with Internet Connectivity**.
+![image](https://github.com/user-attachments/assets/b16c6903-34eb-4251-8ccf-96a8b4125261)
+- Click **Start VCN Wizard** and select **Create VCN**.
+![image](https://github.com/user-attachments/assets/a192d98d-938f-4c5b-985b-44e2a2014a26)
+
 
 ### 2. **Configure Basic VCN Settings**
 - **Name**: Enter a descriptive name (e.g., `OCI_SCM_VCN`).
@@ -14,8 +17,9 @@ A Virtual Cloud Network (VCN) in Oracle Cloud Infrastructure (OCI) is a customiz
 - **Private Subnet CIDR**: Define a private subnet range (default: `10.0.1.0/24`). Example: `10.0.1.0/24`.
 
 ### 3. **Enable Optional Features**
-- Check **Use DNS Hostnames** to assign DNS labels (e.g., `pcvcn.oraclevcn.com`).
+- Check **Use DNS Hostnames** to assign DNS labels (e.g., `OCISCMVCN.oraclevcn.com`).
 - Keep default security list rules for SSH access.
+![image](https://github.com/user-attachments/assets/d65dbc0c-8bd5-49d9-92b0-84bf3b586fae)
 
 ### 4. **Review and Create**
 - Validate the configuration details (e.g., gateways, subnets, route tables).
