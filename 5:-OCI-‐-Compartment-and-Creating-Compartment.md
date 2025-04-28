@@ -14,39 +14,40 @@
 
 **1. Log in to Oracle Cloud Console**
 - Access your Oracle Cloud account.
-![image](https://github.com/user-attachments/assets/297428a6-ec17-47ee-8eb8-5a9121864ef9)
-
+![image](https://github.com/user-attachments/assets/140db19c-4c8a-4e53-b0e0-5afbf5d377ac)
 
 **2. Open the Navigation Menu**
 - Click the *hamburger menu* (three horizontal lines) in the top-left corner.
-- Then, click on **Compartments**.
-![image](https://github.com/user-attachments/assets/fa4ba669-6fe5-4e6c-9c6c-3faaa3191ffc)
+![image](https://github.com/user-attachments/assets/c907a58e-864a-4415-89e8-eb469d172647)
 
 **3. Go to Identity & Security**
 - Under the navigation menu, select **Identity & Security**.
-![image](https://github.com/user-attachments/assets/bdd75b3d-19fb-4bb0-827e-073bfbbe4c2c)
+- Then, click on **Compartments**.
+![image](https://github.com/user-attachments/assets/3eeaf60d-fe43-45ab-a3ac-fdaf637c1e1d)
 
 **4. View Existing Compartments**
 - You’ll see a list of compartments that exist in your tenancy.
 - The root compartment (named after your tenancy) is created by default.
-![image](https://github.com/user-attachments/assets/0912029f-7de7-4b91-a80e-7951e5b8fa73)
+![image](https://github.com/user-attachments/assets/ea4aba36-c136-4519-bcc4-adaef339cfae)
 
 **5. Click ‘Create Compartment’**
 - Click the **Create Compartment** button.
-![image](https://github.com/user-attachments/assets/a371bb01-c16d-4925-bdef-a3c4f26ee54f)
-![image](https://github.com/user-attachments/assets/d472fed5-5443-4e5c-97ee-5605ca716fc3)
+![image](https://github.com/user-attachments/assets/79e640f8-c02c-4b7b-94ad-ff3325389af8)
 
+![image](https://github.com/user-attachments/assets/573c1d44-da76-4e1c-8979-551be93a8916)
 
 **6. Fill in Compartment Details**
 - **Name:** Enter a unique name (up to 100 characters; can include letters, numbers, periods, hyphens, and underscores).
 - **Description:** Provide a brief description of the compartment’s purpose.
 - **Parent Compartment:** By default, this is the root compartment, but you can select another compartment if you want to create a sub-compartment.
 - **Tags (Optional):** Add tags if you want to organize and manage resources by business needs.
-![image](https://github.com/user-attachments/assets/7cc255ea-1cb3-4c69-a54c-d09723c8c330)
+![image](https://github.com/user-attachments/assets/4460e7ea-1f31-40df-ad75-356735c6369f)
+
+![image](https://github.com/user-attachments/assets/711bd89f-309f-4f34-8a57-4a448798771f)
 
 **7. Create the Compartment**
 - Click **Create Compartment** to finish.
-![image](https://github.com/user-attachments/assets/f2122285-2fd7-4980-a700-7ab8bf4b25d0)
+
 
 **8. (Optional) Set Policies**
 - After creating the compartment, you may need to create policies to allow users and groups to access resources in this compartment.
