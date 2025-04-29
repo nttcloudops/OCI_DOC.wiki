@@ -41,13 +41,11 @@
 - **Description:** Provide a brief description of the compartment’s purpose.
 - **Parent Compartment:** By default, this is the root compartment, but you can select another compartment if you want to create a sub-compartment.
 - **Tags (Optional):** Add tags if you want to organize and manage resources by business needs.
-![image](https://github.com/user-attachments/assets/4460e7ea-1f31-40df-ad75-356735c6369f)
 
-![image](https://github.com/user-attachments/assets/711bd89f-309f-4f34-8a57-4a448798771f)
 
 **7. Create the Compartment**
 - Click **Create Compartment** to finish.
-
+![image](https://github.com/user-attachments/assets/e99a8a9f-450a-4ef5-ac07-4a11eb1e65f5)
 
 **8. (Optional) Set Policies**
 - After creating the compartment, you may need to create policies to allow users and groups to access resources in this compartment.
