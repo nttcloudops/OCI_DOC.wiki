@@ -1,13 +1,13 @@
 ## What is an Instance in OCI?
 
-* An **instance** in Oracle Cloud Infrastructure (OCI) is a compute resource-essentially a virtual machine (VM) or a bare metal server-that you can provision in the cloud to run applications, services, or workloads. 
-* Instances can be Linux or Windows machines, and you can choose their compute capacity (CPU, memory, etc.) based on your needs. 
+* An **instance** in Oracle Cloud Infrastructure (OCI) is a compute resource-essentially a virtual machine (VM) or a bare metal server-that we can provision in the cloud to run applications, services, or workloads. 
+* Instances can be Linux or Windows machines, and we can choose their compute capacity (CPU, memory, etc.) based on our needs. 
 * OCI supports several types of instances:
 1.  **Bare Metal:** Dedicated physical servers for maximum performance and isolation.
 1.  **Virtual Machine (VM):** Virtualized compute resources running on shared physical hardware.
 1.  **Dedicated VM Host:** Multiple VMs running on a dedicated bare metal server.
 
-You can start, stop, restart, or terminate instances as needed. When you terminate an instance, changes to local drives are lost, but data on attached block volumes is retained.
+we can start, stop, restart, or terminate instances as needed. When we terminate an instance, changes to local drives are lost, but data on attached block volumes is retained.
 
 ---
 
