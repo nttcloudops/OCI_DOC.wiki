@@ -1,5 +1,5 @@
 ## 1. Tenancy
-* A tenancy is The Oracle Cloud account acts as a secure, isolated container where you create and manage all your cloud resources (e.g., compute instances, storage, networks).
+* A tenancy in the Oracle Cloud account acts as a secure, isolated container where you create and manage all your cloud resources (e.g., compute instances, storage, networks).
 * It is the organization’s "home" in Oracle Cloud.
 * Created automatically when you sign up for Oracle Cloud Infrastructure (OCI).
 
