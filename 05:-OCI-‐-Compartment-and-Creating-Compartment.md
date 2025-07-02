@@ -14,21 +14,24 @@
 
 **1. Log in to Oracle Cloud Console**
 - Access your Oracle Cloud account.
-![image](https://github.com/user-attachments/assets/140db19c-4c8a-4e53-b0e0-5afbf5d377ac)
+![image](https://github.com/user-attachments/assets/4fd74101-8dd1-45af-b44e-4ec2b02f4907)
+
 
 **2. Open the Navigation Menu**
 - Click the *hamburger menu* (three horizontal lines) in the top-left corner.
-![image](https://github.com/user-attachments/assets/c907a58e-864a-4415-89e8-eb469d172647)
+![image](https://github.com/user-attachments/assets/91818b3b-cb55-4109-a6c6-449eb1857c47)
+
 
 **3. Go to Identity & Security**
 - Under the navigation menu, select **Identity & Security**.
 - Then, click on **Compartments**.
-![image](https://github.com/user-attachments/assets/3eeaf60d-fe43-45ab-a3ac-fdaf637c1e1d)
+![image](https://github.com/user-attachments/assets/44a5a1b2-fa47-4ff5-93bb-80f0f714dfcf)
 
 **4. View Existing Compartments**
 - You’ll see a list of compartments that exist in your tenancy.
 - The root compartment (named after your tenancy) is created by default.
-![image](https://github.com/user-attachments/assets/ea4aba36-c136-4519-bcc4-adaef339cfae)
+![image](https://github.com/user-attachments/assets/da4607ae-b310-4365-80eb-2e9e3d3c6b32)
+
 
 **5. Click ‘Create Compartment’**
 - Click the **Create Compartment** button.
