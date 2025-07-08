@@ -35,15 +35,16 @@
 
 **5. Click ‘Create Compartment’**
 - Click the **Create Compartment** button.
-![image](https://github.com/user-attachments/assets/79e640f8-c02c-4b7b-94ad-ff3325389af8)
+![image](https://github.com/user-attachments/assets/d9b68c6b-45d7-44f1-aa91-911b9455315f)
+![image](https://github.com/user-attachments/assets/e4f52a22-c366-48da-acb5-5b66177aea26)
 
-![image](https://github.com/user-attachments/assets/573c1d44-da76-4e1c-8979-551be93a8916)
 
 **6. Fill in Compartment Details**
 - **Name:** Enter a unique name (up to 100 characters; can include letters, numbers, periods, hyphens, and underscores).
 - **Description:** Provide a brief description of the compartment’s purpose.
 - **Parent Compartment:** By default, this is the root compartment, but you can select another compartment if you want to create a sub-compartment.
 - **Tags (Optional):** Add tags if you want to organize and manage resources by business needs.
+![image](https://github.com/user-attachments/assets/f65d91d3-5f05-4c27-b9dc-2bd9d9254c21)
 
 
 **7. Create the Compartment**
