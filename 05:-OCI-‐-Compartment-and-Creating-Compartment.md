@@ -44,19 +44,14 @@
 - **Description:** Provide a brief description of the compartment’s purpose.
 - **Parent Compartment:** By default, this is the root compartment, but you can select another compartment if you want to create a sub-compartment.
 - **Tags (Optional):** Add tags if you want to organize and manage resources by business needs.
-![image](https://github.com/user-attachments/assets/f65d91d3-5f05-4c27-b9dc-2bd9d9254c21)
+![image](https://github.com/user-attachments/assets/e75e8cfc-2a68-4cef-b523-9fb88b9df837)
 
-
-**7. Create the Compartment**
+**7. Create the Compartment and Child Compartments**
 - Click **Create Compartment** to finish.
-![image](https://github.com/user-attachments/assets/e99a8a9f-450a-4ef5-ac07-4a11eb1e65f5)
+![image](https://github.com/user-attachments/assets/0a740132-73a5-4252-b061-b5606c8d01f4)
 
-**8. (Optional) Set Policies**
-- After creating the compartment, you may need to create policies to allow users and groups to access resources in this compartment.
+![image](https://github.com/user-attachments/assets/170050bf-9596-496d-9c59-3648873112b9)
 
-**Example:**
-1. Suppose your company has three departments: HR, IT, and Finance. 
-1. You can create three top-level compartments named `HR`, `IT`, and `Finance` under the root compartment. 
-1. Inside `HR`, you might create sub-compartments like `HR-Dev`, `HR-Test`, and `HR-Prod` for different environments.
+
 
 **Note:** Compartments are essential for organizing and securing your OCI and OIC resources. Creating them is straightforward via the OCI Console, and they provide a foundation for access control and resource management across your cloud environment
