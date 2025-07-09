@@ -37,6 +37,7 @@ click **Next**
 This configuration creates
 - A public subnet with a route to the internet gateway.
 - A private subnet with routes to the NAT and service gateways.
+![image](https://github.com/user-attachments/assets/463d162d-c252-449a-9491-e3c755039c71)
 
 ---
 
