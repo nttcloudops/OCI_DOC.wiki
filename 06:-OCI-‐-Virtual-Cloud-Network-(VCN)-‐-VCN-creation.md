@@ -39,6 +39,8 @@ This configuration creates
 - A private subnet with routes to the NAT and service gateways.
 ![image](https://github.com/user-attachments/assets/463d162d-c252-449a-9491-e3c755039c71)
 
+![image](https://github.com/user-attachments/assets/fb2cb844-9e2c-4c8d-b919-2bc74e1d961d)
+
 ---
 
 ## Benefits of Using the Wizard
