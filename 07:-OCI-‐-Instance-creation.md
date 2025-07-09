@@ -62,6 +62,8 @@ Below is a detailed, step-by-step guide to creating a compute instance using the
 ### **7. Configure Networking**
 - **VCN/Subnet:** Select the VCN and subnet where the instance will be launched (e.g., `10.0.2.0/24` public subnet).
 
+CPrimary VNIC Information section.
+
 ### **8. Add SSH Keys**
 - For Linux instances:
   - Upload your public SSH key or generate a new one in the console.
