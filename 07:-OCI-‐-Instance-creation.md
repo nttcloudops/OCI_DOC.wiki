@@ -54,6 +54,7 @@ Below is a detailed, step-by-step guide to creating a compute instance using the
 - **Shape:** Click **Change Shape** and select the desired compute shape (e.g., `VM.Standard2.1` for a VM with 1 OCPU and 15 GB memory).
 
 ![image](https://github.com/user-attachments/assets/7576c478-662e-4117-a342-202a236aa044)
+![image](https://github.com/user-attachments/assets/17e14e67-955a-4844-8c62-e8449aec7dd7)
 
   - For GPU workloads, select a GPU shape.
   - For high-performance needs, select a bare metal shape.
