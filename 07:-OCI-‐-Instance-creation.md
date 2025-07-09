@@ -62,62 +62,39 @@ Below is a detailed, step-by-step guide to creating a compute instance using the
 ### **7. Configure Networking**
 - **VCN/Subnet:** Select the VCN and subnet where the instance will be launched (e.g., `10.0.2.0/24` public subnet).
 
-CPrimary VNIC Information section.
+-- Click **Next** to navigate to the **Networking** for Primary VNIC Information section.
+![image](https://github.com/user-attachments/assets/ea2af331-2b21-46e4-8648-0a7f420c5a16)
 
 ### **8. Add SSH Keys**
 - For Linux instances:
-  - Upload your public SSH key or generate a new one in the console.
+  - Upload your public SSH key or generate a new one in the console, Here we will be selecting option **generate a key pair for me**
+    and save private & public key
+![image](https://github.com/user-attachments/assets/bc2c6ca4-4396-48d4-b913-8711b68ef1c5)
   - This key is used for secure SSH access to the instance.
+  **Both private and public keys are in PEM format**
+  - To log in to the instance, we need to convert them to PPK format using the puttygen application."
+  - Load existing private key file
+![image](https://github.com/user-attachments/assets/23c309af-62f1-4e57-9ec1-ba87fb8d2dc2)
+
+![image](https://github.com/user-attachments/assets/08f95108-7485-4037-9018-44d025be1baa)
+
+![image](https://github.com/user-attachments/assets/d80f377f-6aea-4d6c-a4f0-7e53546d294d)
+
 - For Windows instances:
   - Set a password or use a key, depending on the image.
 
-### **9. (Optional) Advanced Options**
-- Adjust boot volume size.
-- Add cloud-init scripts for automation.
-- Enable Bastion host access.
-- Configure placement options (dedicated host, capacity reservation, preemptible instance, etc.).
-
+### **9. skip boot volume option for now**
 ### **10. Review and Create**
 - Review your configuration.
 - Click **Create**. The instance will be provisioned and start booting up.
+![image](https://github.com/user-attachments/assets/7a49a0dd-a6c6-44f3-905d-49b6d5923c1e)
 
 ### **11. Access the Instance**
 - Once the instance status is **Running**, note the public IP address.
+
+![image](https://github.com/user-attachments/assets/fb26ed23-b790-4bc5-b789-081620643bdd)
+
 - For Linux: Use SSH to connect (`ssh opc@`).
 - For Windows: Use Remote Desktop Protocol (RDP) with the assigned credentials.
 
----
-
-## Example: Creating a Linux VM Instance
-
-1. **Name:** `web-server-01`
-2. **Compartment:** `pavancyberdude`
-3. **Image:** Oracle Linux 8.x
-4. **Shape:** `VM.Standard2.1` (1 OCPU, 15 GB RAM)
-5. **VCN/Subnet:** `OCI_SCM_VCN` / `public-subnet (10.0.2.0/24)`
-6. **SSH Key:** Upload your public key (e.g., `~/.ssh/id_rsa.pub`)
-7. **Boot Volume:** Default size (or adjust as needed)
-8. **Create**
-
-After a few minutes, your instance will be running and accessible via SSH.
-
----
-
-## Summary Table: Instance Creation Steps
-
-| Step                   | Action/Selection                       | Example Value                |
-|------------------------|----------------------------------------|------------------------------|
-| Name                   | Enter instance name                    | `web-server-01`              |
-| Compartment            | Select compartment                     | `pavancyberdude`             |
-| Image                  | Choose OS image                        | Oracle Linux 8.x             |
-| Shape                  | Select compute shape                   | `VM.Standard2.1`             |
-| VCN/Subnet             | Choose network                         | `OCI_SCM_VCN/public-subnet`  |
-| SSH Key                | Upload/generate SSH key                | `~/.ssh/id_rsa.pub`          |
-| Boot Volume            | Set size (optional)                    | 50 GB                        |
-| Advanced Options       | Configure as needed                    | cloud-init, placement, etc.  |
-| Create                 | Launch the instance                    |                              |
-
----
-
-After creation, you can manage, connect, and scale your instance as required.
 
