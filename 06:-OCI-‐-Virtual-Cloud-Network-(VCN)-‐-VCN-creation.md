@@ -3,33 +3,36 @@ A Virtual Cloud Network (VCN) in Oracle Cloud Infrastructure (OCI) is a customiz
 
 ## Step-by-Step VCN Creation 
 ### 1. **Access the Networking Console**
-- Log in to the OCI Console and navigate to **Networking > Virtual Cloud Networks**.
-![image](https://github.com/user-attachments/assets/b16c6903-34eb-4251-8ccf-96a8b4125261)
-- Click **Start VCN Wizard** and select **VCN with Internet Connectivity**.
-![image](https://github.com/user-attachments/assets/c4c455f0-941c-4fd4-9c40-aed35f3ee503)
+- Log in to the OCI Console and then navigate to **Networking > Virtual Cloud Networks**.
+![image](https://github.com/user-attachments/assets/84966fc0-bf01-458c-8d69-28127baa9286)
 
-![image](https://github.com/user-attachments/assets/b7de0cd7-89eb-4812-9845-ea927957f3cd)
+- Click **Start VCN Wizard** and select **VCN with Internet Connectivity**. Click **Start VCN Wizard** button on the bottom right.
+![image](https://github.com/user-attachments/assets/196baebf-7634-48ad-9f6f-7e7d1f8e91c6)
 
 ### 2. **Configure Basic VCN Settings**
-- **Name**: Enter a descriptive name (e.g., `OCI_SCM_VCN`).
-- **Compartment**: Select the target compartment (e.g., `SCM`).
-- **CIDR Block**: Specify the IPv4 range for the VCN (default: `10.0.0.0/16`). Example: `10.0.0.0/16`.
-- **Public Subnet CIDR**: Define a public subnet range (default: `10.0.0.0/24`). Example: `10.0.2.0/24`.
-- **Private Subnet CIDR**: Define a private subnet range (default: `10.0.1.0/24`). Example: `10.0.1.0/24`.
-![image](https://github.com/user-attachments/assets/b63671cb-2a67-4dc1-80ef-a0dc63dd3f42)
+- **Name**: Enter a descriptive name (e.g., `Sandbox`).
+- **Compartment**: Select the target compartment (e.g., `Network`).
+![image](https://github.com/user-attachments/assets/84364555-f1bf-424a-80f3-ccfb3653c6cb)
 
-### 3. **Enable Optional Features**
-- Check **Use DNS Hostnames** to assign DNS labels (e.g., `OCISCMVCN.oraclevcn.com`).
-- Keep default security list rules for SSH access.
-![image](https://github.com/user-attachments/assets/7b954b65-51b5-4d3f-bff9-62a8ea93d850)
+- **CIDR Block**: Specify the IPv4 range for the VCN (default: `192.0.0.0/16`). Example: `192.0.0.0/16`.
+- **Public Subnet CIDR**: Define a public subnet range (default: `192.0.0.0/24`). Example: `192.0.2.0/24`.
+- **Private Subnet CIDR**: Define a private subnet range (default: `192.0.1.0/24`). Example: `192.0.1.0/24`.
+![image](https://github.com/user-attachments/assets/09406475-c3d8-48f9-b94f-11e51b8d919c)
 
-### 4. **Review and Create**
-- Validate the configuration details (e.g., gateways, subnets, route tables).
+click **Next**
+
+### 3. **Review and Create**
+- Validate the configuration details (e.g., gatewsubnets, andnets, route tables).
+![image](https://github.com/user-attachments/assets/9acd1ea7-7768-4f51-9c3b-7dbebb3a2d53)
+
+![image](https://github.com/user-attachments/assets/2e189793-92af-4f39-a69a-3a7094b5c8d8)
+
 - Click **Create** to provision the VCN and associated resources.
-![image](https://github.com/user-attachments/assets/d61be582-8856-487d-bf07-01ca1ec94a7f)
 
-### 5. **Click on view VCN**
-![image](https://github.com/user-attachments/assets/5d00e680-c689-4624-842f-24c37e248d0f)
+![image](https://github.com/user-attachments/assets/8ef8ea9a-0b8d-4ca1-bc5c-93d13478e67b)
+
+### 4. **Click on view VCN**
+![image](https://github.com/user-attachments/assets/c9e96172-9769-437c-8ef0-cc15eeeeae35)
 
 This configuration creates
 - A public subnet with a route to the internet gateway.
