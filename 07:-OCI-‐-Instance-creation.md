@@ -11,32 +11,50 @@ we can start, stop, restart, or terminate instances as needed. When we terminate
 
 ---
 
-## Step-by-Step Approach for Instance Creation in OCI
+## Step-by-Step Approach for Instance Creation in OCI via Interface
 
 Below is a detailed, step-by-step guide to creating a compute instance using the OCI Console, with practical examples.
 
 ### **1. Prerequisites**
 - You need an OCI account with appropriate permissions.
+![image](https://github.com/user-attachments/assets/6752124e-4ff4-4e7c-9f77-c3527586fe62)
+
 - A Virtual Cloud Network (VCN) and subnet must be available (can be created using the VCN Wizard).
+![image](https://github.com/user-attachments/assets/31ee5c5b-26ce-4411-9646-d3435283106c)
+
 - SSH key pair (for Linux instances) or password (for Windows instances).
 
 ### **2. Navigate to Compute Instances**
 - Log in to the OCI Console.
+![image](https://github.com/user-attachments/assets/287a2e64-ba0c-4c10-915f-8bbf95efff7f)
+
 - Go to **Menu > Compute > Instances**.
+![image](https://github.com/user-attachments/assets/50f29e19-55ab-471b-b153-5f0292e2971d)
 
 ### **3. Start Instance Creation**
 - Click **Create Instance**.
+![image](https://github.com/user-attachments/assets/0a910f25-678c-4ff2-9252-00e8c5cd13e8)
 
 ### **4. Configure Basic Details**
 - **Name:** Enter a name for your instance (e.g., `web-server-01`). The name does not have to be unique.
 - **Compartment:** Select the compartment where the instance will reside.
+![image](https://github.com/user-attachments/assets/515ee45b-f547-4cf5-85d8-9561e6090823)
+
+![image](https://github.com/user-attachments/assets/972692b0-b52a-42b6-b55b-ac387a98e0c4)
+
+- **Placement:** Select the AD/FD where the instance will reside.
+![image](https://github.com/user-attachments/assets/237b7276-2551-41a7-b87a-e90be5f89932)
 
 ### **5. Select an Image**
 - **Operating System/Image:** Choose an OS image (e.g., Oracle Linux, Ubuntu, Windows Server). For example, select the latest Oracle Linux image.
+![image](https://github.com/user-attachments/assets/37c0911e-e200-444c-b686-d11b377cde2d)
 
 ### **6. Choose a Shape**
 - Click **Show Shape, Network and Storage Options** (or similar).
 - **Shape:** Click **Change Shape** and select the desired compute shape (e.g., `VM.Standard2.1` for a VM with 1 OCPU and 15 GB memory).
+
+![image](https://github.com/user-attachments/assets/7576c478-662e-4117-a342-202a236aa044)
+
   - For GPU workloads, select a GPU shape.
   - For high-performance needs, select a bare metal shape.
 
