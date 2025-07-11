@@ -71,7 +71,7 @@ Below is a detailed, step-by-step guide to creating a compute instance using the
     and save private & public key
 ![image](https://github.com/user-attachments/assets/bc2c6ca4-4396-48d4-b913-8711b68ef1c5)
   - This key is used for secure SSH access to the instance.
-  **Both private and public keys are in PEM format**
+  **download Both private and public keys are in PEM format**
   - To log in to the instance, we need to convert them to PPK format using the puttygen application."
   - Load existing private key file
 ![image](https://github.com/user-attachments/assets/23c309af-62f1-4e57-9ec1-ba87fb8d2dc2)
