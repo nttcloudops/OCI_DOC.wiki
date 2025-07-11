@@ -3,6 +3,9 @@
 **1. Connect via SSH with a Private Key (Initial Access)**
 - Initially, OCI Linux instances are set up for SSH key-based authentication, not password-based logins. 
 Use your SSH private key to connect to the instance for the first time.
+**Step 1 : Open putty**
+Open Putty App
+Paste the public IP under the session category.
 
 **2. Enable Password Authentication in SSH Configuration**
 - Edit the SSH configuration file:
