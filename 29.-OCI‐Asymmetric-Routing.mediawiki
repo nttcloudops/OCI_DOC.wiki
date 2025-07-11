@@ -1,0 +1,65 @@
+## Step-by-Step Guide: Asymmetric Routing in Oracle Cloud Infrastructure (OCI)
+
+**Asymmetric routing** occurs when the path that network traffic takes from source to destination is different from the return path. In OCI, this scenario is common when multiple connections (such as Site-to-Site VPN and FastConnect) are established between on-premises networks and OCI Virtual Cloud Networks (VCNs).
+
+### 1. Understanding Asymmetric Routing in OCI
+
+- **Definition:** Asymmetric routing means request and response packets traverse different network paths.
+- **OCI Context:** OCI supports asymmetric routing, especially when multiple connections exist between your on-premises network and OCI (e.g., both VPN and FastConnect).
+
+### 2. Typical Use Cases
+
+- Redundant connections for high availability (multiple VPN tunnels or VPN + FastConnect).
+- Load balancing across multiple paths.
+- Scenarios where services like Oracle Analytics Cloud initiate connections to on-premises clients.
+
+### 3. How OCI Handles Asymmetric Routing
+
+- **Route Selection:** OCI uses the shortest AS path for routing, regardless of the path used to initiate the connection.
+- **Multiple Tunnels:** If you advertise the same route (e.g., 0.0.0.0/0) over multiple tunnels, OCI may send return traffic over any available tunnel, resulting in asymmetric routing.
+- **BGP and AS Path Prepending:** You can influence OCI’s routing decisions using BGP and AS path prepending to prefer certain paths for outgoing traffic.
+
+### 4. Step-by-Step: Configuring and Managing Asymmetric Routing
+
+#### Step 1: Establish Multiple Connections
+
+- Set up multiple Site-to-Site VPN tunnels, or a combination of VPN and FastConnect, between your on-premises network and OCI.
+
+#### Step 2: Advertise Routes
+
+- Advertise the same or overlapping routes (e.g., default route 0.0.0.0/0) over all connections if you want OCI to use any path for return traffic (enabling asymmetric routing).
+- To prefer one path, advertise more specific routes on the preferred connection and less-specific or default routes on the backup.
+
+#### Step 3: Configure Customer-Premises Equipment (CPE)
+
+- Ensure your on-premises CPE (router/firewall) is configured to handle return traffic that may arrive on any tunnel.
+    - For firewalls, enable features like TCP state bypass or disable strict inspection to allow asymmetric flows.
+    - Make sure access lists do not block return traffic on alternate paths.
+
+#### Step 4: Monitor and Troubleshoot
+
+- Use OCI’s network monitoring tools and logs to observe traffic paths.
+- If you encounter issues (e.g., dropped packets, failed connections), verify that your CPE and firewall configurations support asymmetric routing.
+
+### 5. Forcing Symmetric Routing (If Needed)
+
+- If you require symmetric routing (same path for both directions), use BGP with AS path prepending to make one path more preferable for both inbound and outbound traffic.
+- Configure more-specific routes for the primary connection and less-specific for the backup.
+
+### 6. Common Issues and Best Practices
+
+- **Firewall Statefulness:** Asymmetric routing can cause issues with stateful firewalls that expect both directions of a flow to pass through the same device. Adjust firewall settings as needed.
+- **Testing:** Always test your configuration with real traffic and monitor for unexpected behavior.
+- **Documentation:** Refer to Oracle’s official documentation for detailed configuration examples and troubleshooting tips.
+
+### Summary Table: Key Steps
+
+| Step | Action                        | Notes                                         |
+|------|-------------------------------|-----------------------------------------------|
+| 1    | Set up multiple connections   | VPN, FastConnect, or both                     |
+| 2    | Advertise routes              | Same route = asymmetric; specific = preferred |
+| 3    | Configure CPE/firewall        | Allow for return traffic on any tunnel        |
+| 4    | Monitor & troubleshoot        | Use logs and monitoring tools                 |
+| 5    | (Optional) Force symmetric    | Use BGP and AS path prepending                |
+
+**Tip:** Asymmetric routing is supported and often necessary for redundancy and high availability in OCI, but it requires careful configuration of both OCI and your on-premises network equipment to ensure reliable connectivity.
