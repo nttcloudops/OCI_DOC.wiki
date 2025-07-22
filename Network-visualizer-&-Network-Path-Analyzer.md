@@ -29,4 +29,13 @@
 ## Errored out 
 <img width="1619" height="802" alt="image" src="https://github.com/user-attachments/assets/2630f83f-4ed7-41ac-9aa8-464b04c902a9" />
 
+## Researched
+<img width="1619" height="802" alt="image" src="https://github.com/user-attachments/assets/6d2f0c83-46a3-403a-82cf-8ef97261d6ab" />
+
+## identified that issue with Port no., fixed it and Ran the analysis 
+<img width="1610" height="778" alt="image" src="https://github.com/user-attachments/assets/88555028-9cea-4266-a7d3-e5af527f9d4a" />
+
+<img width="1610" height="778" alt="image" src="https://github.com/user-attachments/assets/4aa0ace7-6175-4b23-a2ef-dd23b6b420f7" />
+
+
 
