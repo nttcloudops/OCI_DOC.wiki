@@ -29,7 +29,9 @@
 ## Errored out 
 <img width="1619" height="802" alt="image" src="https://github.com/user-attachments/assets/2630f83f-4ed7-41ac-9aa8-464b04c902a9" />
 
-## Researched
+## Researched, ingress rule is configured with port: 22 for TCP , but I tested it for port : 80 which triggered to be a failure in connection.
+<img width="1610" height="778" alt="image" src="https://github.com/user-attachments/assets/e66ee9c8-167b-492c-bef4-73546e3808fa" />
+
 <img width="1619" height="802" alt="image" src="https://github.com/user-attachments/assets/6d2f0c83-46a3-403a-82cf-8ef97261d6ab" />
 
 ## identified that issue with Port no., fixed it and Ran the analysis 
