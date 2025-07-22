@@ -12,6 +12,21 @@
 <img width="1734" height="548" alt="image" src="https://github.com/user-attachments/assets/38fad8c1-0a75-43c2-b3e2-7b06d80a3b37" />
 
 ## Give name, select Compartment and protocol
-<img width="959" height="548" alt="image" src="https://github.com/user-attachments/assets/16ae7f14-2611-4628-b293-2406b33a1200" />
+<img width="1698" height="556" alt="image" src="https://github.com/user-attachments/assets/f5538981-a991-41fb-891b-9dac85ef4c02" />
 
-## Select Source type in source
+# Select Source type in source
+<img width="1698" height="556" alt="image" src="https://github.com/user-attachments/assets/30a15dbf-4add-450f-a1fe-50df0844a5da" />
+
+## Select compute instance, VNIC & source IP address
+<img width="1698" height="719" alt="image" src="https://github.com/user-attachments/assets/fe250bb3-bc78-4426-87a2-6282eb9e70a7" />
+
+# Now, select Destination type in Destination, compute instance, VNIC,Destination IP address & Destination port
+<img width="899" height="793" alt="image" src="https://github.com/user-attachments/assets/b3ed4362-2770-46e0-aae7-09e7f877a861" />
+
+## Select Direction of analysis an then click Run Analysis
+<img width="899" height="846" alt="image" src="https://github.com/user-attachments/assets/92a2be82-bc0e-4808-b1d6-66951a8ea574" />
+
+## Errored out 
+<img width="1619" height="802" alt="image" src="https://github.com/user-attachments/assets/2630f83f-4ed7-41ac-9aa8-464b04c902a9" />
+
+
