@@ -3,11 +3,23 @@
 ### 1. Create the Hub VCN
 
 1. **Go to the OCI Console** and navigate to the main menu (≡) > Networking > Virtual Cloud Networks.
+<img width="538" height="396" alt="image" src="https://github.com/user-attachments/assets/e9284e8c-0110-4301-bd67-1961aa02ba9c" />
+
 2. Click **Create VCN**.
+<img width="538" height="396" alt="image" src="https://github.com/user-attachments/assets/52be11c3-5178-4baa-acf3-0b88717be32d" />
+
 3. Enter a **name** for your Hub VCN (e.g., "Hub-VCN").
+<img width="538" height="396" alt="image" src="https://github.com/user-attachments/assets/7d581701-18c0-4986-83c0-626b318df2d0" />
+
+
 4. Specify the **IPv4 CIDR block** for the VCN (e.g., 10.0.0.0/16).
+<img width="538" height="396" alt="image" src="https://github.com/user-attachments/assets/1d7bcad3-64db-4e9e-b619-89f37384c7c3" />
+
 5. Choose the **compartment** where the VCN resides.
+<img width="538" height="396" alt="image" src="https://github.com/user-attachments/assets/6778e3b9-f134-4eab-a3b9-9c06a30397dc" />
+
 6. Click **Create VCN**. Wait until status shows as “Available”
+<img width="1021" height="550" alt="image" src="https://github.com/user-attachments/assets/f84a3386-4e2f-48c7-95d2-3b0a43182c02" />
 
 
 ### 2. Create the Hub Public Subnet
